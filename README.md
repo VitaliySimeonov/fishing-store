@@ -28,7 +28,13 @@ Open http://localhost:8000/ in a browser. Admin: http://localhost:8000/admin/. D
 
 Upload the contents of this folder (including `admin/`, `demo/`, `img/` and `.nojekyll`) to the root of your GitHub repository. In repository Settings → Pages, select Deploy from a branch, branch `main`, folder `/(root)`. Once deployed, use the URL reported by GitHub. All routes and assets in this export use relative paths compatible with project sites hosted in a repository subdirectory.
 
-The original ChatGPT Sites preview is available at https://fishing-store-vibe-prototype.radiantpatio513.chatgpt.site/ (subject to its sharing settings). This export is an independent static copy, not a live synchronization.
+## Live Demo
+
+Explore the interactive Fishing Store prototype:
+
+- [Online Store](https://vitaliysimeonov.github.io/fishing-store/)
+- [Administration Panel](https://vitaliysimeonov.github.io/fishing-store/admin/)
+- [Project Demo](https://vitaliysimeonov.github.io/fishing-store/demo/)
 
 ## Project structure
 
@@ -40,4 +46,4 @@ The original ChatGPT Sites preview is available at https://fishing-store-vibe-pr
 
 ## Design and distribution
 
-Workflow: Google Stitch design exploration → ChatGPT Sites interactive prototype → portable static source export. The source matches the multilingual prototype with minor path and routing adaptations for static hosting. No license is granted by this export; confirm that all visual assets may be redistributed publicly before publishing. The images came from the supplied design prototype; their rights have not been independently verified.
+Workflow: Design exploration → interactive prototype → portable static website. The source matches the multilingual prototype with minor path and routing adaptations for static hosting. No license is granted by this export; confirm that all visual assets may be redistributed publicly before publishing. The images came from the supplied design prototype; their rights have not been independently verified.
